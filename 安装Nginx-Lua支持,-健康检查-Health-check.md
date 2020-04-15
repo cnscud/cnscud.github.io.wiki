@@ -32,7 +32,8 @@ $ rm /usr/local/lib/libluajit-5.1.so*
 
 ## 编译安装Nginx
 
-```  ./configure --prefix=/opt/apps/nginxlua --user=nobody --group=nobody --with-http_ssl_module --with-http_realip_module --with-http_addition_module --with-http_sub_module --with-http_dav_module --with-http_flv_module   --with-http_gunzip_module --with-http_gzip_static_module --with-http_stub_status_module   --with-threads  --with-file-aio --with-http_v2_module --with-stream --with-stream_ssl_module   --add-module=../lua-nginx-module-0.10.11 --add-module=../lua-upstream-nginx-module-0.07 --with-openssl=../openssl-OpenSSL_1_0_2n --with-pcre=../pcre-8.38
+```  
+./configure --prefix=/opt/apps/nginxlua --user=nobody --group=nobody --with-http_ssl_module --with-http_realip_module --with-http_addition_module --with-http_sub_module --with-http_dav_module --with-http_flv_module   --with-http_gunzip_module --with-http_gzip_static_module --with-http_stub_status_module   --with-threads  --with-file-aio --with-http_v2_module --with-stream --with-stream_ssl_module   --add-module=../lua-nginx-module-0.10.11 --add-module=../lua-upstream-nginx-module-0.07 --with-openssl=../openssl-OpenSSL_1_0_2n --with-pcre=../pcre-8.38
 ```
 
 实际路径按自己需要调整.
